@@ -1,0 +1,22 @@
+frontend-cocinero/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── RecetaDetalleModal.jsx
+│   │   └── RecetaFormModal.jsx
+│   ├── context/
+│   │   └── AuthContext.jsx
+│   ├── pages/
+│   │   ├── AuthPage.jsx
+│   │   └── RecetarioPage.jsx
+│   ├── services/
+│   │   └── api.js
+│   ├── styles/
+│   │   └── global.css
+│   ├── App.jsx
+│   └── main.jsx
+├── .env
+├── index.html
+├── package.json
+└── vite.config.js

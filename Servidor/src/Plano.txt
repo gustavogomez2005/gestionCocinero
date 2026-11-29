@@ -1,0 +1,21 @@
+api-cocinero/
+├── certs/
+│   ├── key.pem
+│   └── cert.pem
+├── src/
+│   ├── config/
+│   │   ├── db.js
+│   │   └── passport.js
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   └── recetasController.js
+│   ├── middlewares/
+│   │   ├── authMiddleware.js
+│   │   └── validators.js
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   └── recetasRoutes.js
+│   └── app.js
+├── .env
+├── package.json
+└── server.js
